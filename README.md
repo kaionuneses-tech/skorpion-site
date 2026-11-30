@@ -79,6 +79,10 @@ git add -A; git commit -m "Descreva a alteração"; git push
 
 O GitHub republica sozinho em 1 ou 2 minutos.
 
+O domínio extra **skorpionimportacoes.com.br** apenas redireciona para este site
+(mantendo a página pedida). Ele mora no repositório `kaionuneses-tech/skorpion-redirect`,
+porque o GitHub Pages aceita um domínio por repositório.
+
 O DNS do domínio fica no registro.br e o e-mail é do Zoho. Para ligar o site, foram
 **adicionados** 4 registros `A` (185.199.108.153, 185.199.109.153, 185.199.110.153,
 185.199.111.153) e um `CNAME` `www` → `kaionuneses-tech.github.io`. Nunca troque os
